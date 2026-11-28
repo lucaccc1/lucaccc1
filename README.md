@@ -23,5 +23,5 @@ I primarily build and deploy **Applied Machine Learning** and **AI** systems, ba
 ---
 
 ### Connect
-- - **Resume (Latest PDF):** [Download CV](https://github.com/lucaccc1/resume/raw/main/Luca_Coccia_Resume.pdf)
+- **Resume (Latest PDF):** [Download CV](https://github.com/lucaccc1/resume/raw/main/Luca_Coccia_Resume.pdf)
 - **Email:** lucaccc01@gmail.com
