@@ -15,7 +15,7 @@ I build and deploy **Applied Machine Learning** and **AI** systems, with some ha
 |---|---|---|
 | **[M-L-GP](https://github.com/lucaccc1/M-L-GP)** | Machine Learning | Hybrid ML + Monte Carlo pipeline predicting MotoGP race outcomes from live session data with an [interactive Streamlit app](https://m-l-gp-a9tcmeva8ulhjuo2wtwipy.streamlit.app/). |
 | **[RECoN/dir](https://github.com/lucaccc1/RECoN-dir)** | AI · Binary Analysis | Bachelor's thesis: pipeline that suggests descriptive names for functions in stripped binaries, benchmarking local LLMs. |
-| **[Linear vs Learned Representations](https://github.com/lucaccc1/linear-vs-learned-representation)** | Machine Learning | Coursework comparing linear classifiers with learned representations. |
+<!-- | **[Linear vs Learned Representations](https://github.com/lucaccc1/linear-vs-learned-representation)** | Machine Learning | Coursework comparing linear classifiers with learned representations. | -->
 | **[Rinnemon](https://rinnemon.vercel.app)** | Full-Stack · Web App | Browser-based roguelike inspired by Pokémon mechanics. [live demo] |
 
 ---
